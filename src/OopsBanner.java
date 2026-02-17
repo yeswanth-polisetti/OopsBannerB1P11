@@ -1,5 +1,6 @@
 public class OopsBanner{
     public static void main(String[] args){
-        System.out.println("Welcome to OOPS Banner...");
+        // UC1: Print OOPS
+        System.out.println("OOPS");
     }
 }
